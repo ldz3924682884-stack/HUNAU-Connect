@@ -1,0 +1,31 @@
+# Build products and local tests
+/android-stage/
+/android-signing/
+**/local-fixture/
+*.exe
+*.apk
+*.aab
+*.idsig
+*.class
+*.pdb
+*.zip
+*.avd/
+build/
+.gradle/
+.idea/
+.vs/
+local.properties
+
+# Credentials, local browser data and signing keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.dpapi
+*.key
+*.bin
+*.log
+**/*Browser/
+.env
+.env.*
